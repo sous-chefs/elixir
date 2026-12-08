@@ -5,6 +5,13 @@ This file is used to list changes made in each version of the elixir cookbook.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.2](https://github.com/sous-chefs/elixir/compare/v4.0.1...v4.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([797aec2](https://github.com/sous-chefs/elixir/commit/797aec2c2e34d177ca21c2c08e4c0253b16de86c))
+
 ## [4.0.1](https://github.com/sous-chefs/elixir/compare/v4.0.0...v4.0.1) (2026-07-09)
 
 
